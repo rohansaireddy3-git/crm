@@ -1,0 +1,6 @@
+{
+  "name": "EstateFlow AI",
+  "description": "Real Estate Sales & CRM Management Platform for Indian real estate developers and property sales teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
